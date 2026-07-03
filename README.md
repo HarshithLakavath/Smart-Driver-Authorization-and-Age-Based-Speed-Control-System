@@ -116,7 +116,7 @@ python smartdrive.py
 ## 🗺️ Roadmap
 
 - [x] Stage 1 — Face detection + Engine lock/unlock ✅
-- [ ] Stage 2 — Face recognition — authorized drivers only
+- [x] Stage 2 — Face recognition — authorized drivers only ✅
 - [ ] Stage 3 — Age estimation + Speed tier control
 - [ ] Stage 4 — Raspberry Pi physical prototype
 - [ ] Stage 5 — VAHAN API + DigiLocker integration
